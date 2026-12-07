@@ -60,4 +60,9 @@ Currently under development.
 
 New features, improvements, and gemstone entries will be added as development progresses.
 
+## 👨‍💻 Author
+
+**Abhishek Rajesh Singh**
+
+BSc Information Technology Student
 
