@@ -53,7 +53,9 @@ Gemstone-Wiki/
 - Understand JavaScript DOM manipulation and event handling.
 - Practice organizing a multi-page website.
 - Build a project that demonstrates practical frontend development skills.
-
+## TO DO LIST:- 
+- Adding a search bar
+- creating a basic homepage
 ## 🚧 Project Status
 
 Currently under development.
