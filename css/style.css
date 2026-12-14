@@ -121,3 +121,24 @@
     cursor: pointer;
     font-size: 16px;
 }
+/* Hero Section Styles */
+.hero {
+    background-image: url('../assets/images/hero-image.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45%;
+    width: auto;
+    /*background-color: #f5f5f5;*/
+    
+}
+.hero__content {
+    background-position: left;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
