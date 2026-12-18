@@ -58,6 +58,7 @@ Gemstone-Wiki/
 - Better Stock images
 - Creating a basic homepage
 - Custom scroll bar
+- Create a modal for gems
 ## 🚧 Project Status
 
 Currently under development.
