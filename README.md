@@ -54,8 +54,10 @@ Gemstone-Wiki/
 - Practice organizing a multi-page website.
 - Build a project that demonstrates practical frontend development skills.
 ## TO DO LIST:- 
-- Adding a search bar
-- creating a basic homepage
+- A database for gems
+- Better Stock images
+- Creating a basic homepage
+- Custom scroll bar
 ## 🚧 Project Status
 
 Currently under development.
