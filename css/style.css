@@ -145,15 +145,25 @@
 .gem-container {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
+    justify-content:center;
+    gap: 30px;
+    padding: 10px;
 }
-.featured-gem {
+
+/* Featured Gem Modal Effect */
+.featured-gems-card {
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    height: 350px;
     background-color: #fff;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    overflow: hidden;
-    width: 300px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+.gem-image {
+    width: 150px;
+    height: 200px;
+    border-radius: 1px;
+    border: 1px solid #ccc;
 }

@@ -56,9 +56,11 @@ Gemstone-Wiki/
 ## TO DO LIST:- 
 - A database for gems
 - Better Stock images
-- Creating a basic homepage
+- ~~Creating a basic homepage~~
 - Custom scroll bar
+- Add js for modals
 - Create a modal for gems
+- Make every image 540x720px
 ## 🚧 Project Status
 
 Currently under development.
